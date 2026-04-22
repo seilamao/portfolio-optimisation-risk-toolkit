@@ -1,5 +1,9 @@
 # Robust Portfolio Optimisation Under Transaction Costs
 
+## Technical Report
+
+[View Full Report (PDF)](report/Robust_Portfolio_Optimisation_Under_Estimation_Error_and_Transaction_Costs.pdf)
+
 ## Overview
 
 This project implements a complete portfolio construction and risk modelling framework in Python. It develops and evaluates mean–variance portfolios under realistic implementation constraints, including long-only restrictions, rolling-window backtesting, turnover measurement, and transaction cost modelling.
